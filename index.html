@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI For Everyday Brand Presentation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background"></div>
+    <main class="deck" aria-live="polite">
+      <header class="top-bar">
+        <span class="brand-label">AI For Everyday</span>
+        <div class="progress">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <span class="slide-count" id="slide-count">1 / 23</span>
+      </header>
+      <section class="slides" id="slides"></section>
+      <footer class="controls" aria-label="Slide navigation">
+        <button class="control-button" id="prev-button" aria-label="Previous slide">
+          ← Prev
+        </button>
+        <button class="control-button" id="next-button" aria-label="Next slide">
+          Next →
+        </button>
+      </footer>
+    </main>
+    <script src="slides.js" type="module"></script>
+  </body>
+</html>
